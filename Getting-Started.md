@@ -50,3 +50,7 @@ Craft a _**『Chaos Core Chi』**_ with one each of 『Living Harmony Chi』,『
 
 You can now use a『Chaos Core Chi』 and a Roaming Chi Cage on a Crafting Table to craft the _**Chaos Soul Cage**_!
 
+## Step 4
+
+Interact your spirit with the Chaos Soul Cage and your items will return.(XP not included)
+
