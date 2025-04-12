@@ -52,5 +52,5 @@ You can now use a『Chaos Core Chi』 and a Roaming Chi Cage on a Crafting Table
 
 ## Step 4
 
-Interact your spirit with the Chaos Soul Cage and your items will return.(XP not included)
+Holding the Chaos Soul Cage,interact with your spirit and your items will return.(XP not included)
 
