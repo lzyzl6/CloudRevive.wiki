@@ -28,5 +28,5 @@ You may figure it out that you have to get a "_**Chaos Soul Cage**_" to get your
 
 ## Step 1
 
-Use the _Primordial Pearl_ and an lantern
+Use the _Primordial Pearl_ and a lantern to craft a Primordial Cage.
 
